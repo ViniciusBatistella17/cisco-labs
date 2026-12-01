@@ -51,7 +51,6 @@ PC0 permaneceu com `192.168.10.1/24`, sem gateway.
 | 192.168.10.4/16 | Ping funcionou | Ambos consideram o outro IP local |
 | 192.168.20.4/16 | Ping falhou nos dois sentidos | PC3 considera PC0 local, mas PC0 não possui rota para PC3 |
 
-No último cenário, a chegada da solicitação ao PC0 e a falha no retorno são uma explicação teórica, não uma captura confirmada.
 
 ## Comandos utilizados
 - `ipconfig`: consultar configuração IPv4.
